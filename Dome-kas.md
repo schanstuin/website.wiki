@@ -1,0 +1,17 @@
+# Dome kas
+
+## planten
+Momenteel staan er vier bakken:
+
+* 3x courgette
+* 1x avocado boom 
+
+##
+In de komende weken komt er regenwater opvang en pompen. En kassen plastic in de dome.
+
+## Frame Bouw
+De dome kas is gemaakt door [Marten Vijn](http://martenvijn.nl). Het is een v3 geodesische dome. Het rekenmodel kan je vinden op [desertdomes](desertdomes.com). Vervolg modelen staan [domorama](http://www.domerama.com/calculators/3v-geodesic-dome-calculator/), die een vlakke bodem hebben. 
+
+De tekeningen van de mallen om te lassen staan op [dome op thingiverse](https://www.thingiverse.com/thing:1670930).
+De zijn geschikt om te lasercutten.
+
