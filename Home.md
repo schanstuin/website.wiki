@@ -1,5 +1,5 @@
-Welcome to the website wiki!
+De Leidse Schanstuin heeft wiki. 
 
-Schanstuin heeft wiki. Een plek een dingen te documenteren.
+Een plek een dingen te documenteren.
 
 
