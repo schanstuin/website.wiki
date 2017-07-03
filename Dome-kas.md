@@ -1,6 +1,6 @@
 # Dome kas
 
-## planten
+## Planten
 Momenteel staan er vier bakken:
 
 * 3x courgette
